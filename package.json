@@ -1,6 +1,6 @@
 {
 	"name": "svelte-kit-templates",
-	"version": "1.7.0",
+	"version": "1.7.1",
 	"type": "module",
 	"scripts": {
 		"bump": "node index.ts",
@@ -9,7 +9,7 @@
 	},
 	"devDependencies": {
 		"@types/node": "^26.6.6",
-		"sv": "1.7.0",
+		"sv": "1.7.1",
 		"valibot": "^1.5.0"
 	},
 	"devEngines": {
