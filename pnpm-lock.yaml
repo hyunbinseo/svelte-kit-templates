@@ -173,8 +173,8 @@ importers:
         specifier: runtime:26.13.0
         version: runtime:26.13.0
       sv:
-        specifier: 1.8.0
-        version: 1.8.0
+        specifier: 1.9.0
+        version: 1.9.0
       valibot:
         specifier: ^1.5.0
         version: 1.5.0(typescript@6.0.3)
@@ -2037,8 +2037,8 @@ packages:
     resolution: {integrity: sha512-UjgapumWlbMhkBgzT7Ykc5YXUT46F0iKu8SGXq0bcwP5dz/h0Plj6enJqjz1Zbq2l5WaqYnrVbwWOWMyF3F47g==}
     engines: {node: '>=0.10.0'}
 
-  sv@1.8.0:
-    resolution: {integrity: sha512-1uOrIMJqJt+CoV5rCy9bUZ1kuWn8mibnxmIeUVZNliv0PcAGLjAu7tybxLgRQ1sv0Mi8yHcLUDJg7yB75tKFOQ==}
+  sv@1.9.0:
+    resolution: {integrity: sha512-lMd9bu5UsCCLvWPHjoEXwXXPk0POP8dWy5Xq7cKm3HqPkpx3iOKU9NozZkuQXxsRXhRdoyhfCFGdvF4iXTT2wA==}
     hasBin: true
 
   svelte-check@4.7.8:
@@ -3393,7 +3393,7 @@ snapshots:
 
   source-map@0.6.1: {}
 
-  sv@1.8.0:
+  sv@1.9.0:
     dependencies:
       '@sveltejs/sv-utils': 1.2.0
 
