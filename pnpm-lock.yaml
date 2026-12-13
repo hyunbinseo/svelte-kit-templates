@@ -173,8 +173,8 @@ importers:
         specifier: runtime:26.13.0
         version: runtime:26.13.0
       sv:
-        specifier: 1.9.0
-        version: 1.9.0
+        specifier: 1.10.0
+        version: 1.10.0
       valibot:
         specifier: ^1.5.0
         version: 1.5.0(typescript@6.0.3)
@@ -1023,8 +1023,8 @@ packages:
     resolution: {integrity: sha512-VT3qmUb8pRV2QrZjd8iAmtg8lf4W0TIjZbvXtz5MKei/q96teWZgGJyyidJzOjzZzvdq616eSRVeMYIQChUTAQ==}
     engines: {node: '>= 18.0.0'}
 
-  '@sveltejs/sv-utils@1.2.0':
-    resolution: {integrity: sha512-QFg3vf5Q2/Mzl0IZQ/6upmEe4dXCNjP/k2vfWWGsQFZC1lsEhtlOEHkTq8zKklCRPdITiknCZU/oAbqqQGEvQA==}
+  '@sveltejs/sv-utils@1.2.1':
+    resolution: {integrity: sha512-cV5qeQgIIkm999T3NfV7J5Ibu6FQmnVSO/mbJ89e1Y3wVWKwlqX5Hd+vDidMhIfKrw3JbcUL5jwdUS+H/3+1jg==}
 
   '@sveltejs/vite-plugin-svelte@7.3.1':
     resolution: {integrity: sha512-ZPsLN8B1e/En+Ak5s4V7srFDT532oS0qieLsQwu63NGKsS+iAjoO2Js1BochlHlglcU+Pt7WAO3C5Ee+4f6gVA==}
@@ -2037,8 +2037,8 @@ packages:
     resolution: {integrity: sha512-UjgapumWlbMhkBgzT7Ykc5YXUT46F0iKu8SGXq0bcwP5dz/h0Plj6enJqjz1Zbq2l5WaqYnrVbwWOWMyF3F47g==}
     engines: {node: '>=0.10.0'}
 
-  sv@1.9.0:
-    resolution: {integrity: sha512-lMd9bu5UsCCLvWPHjoEXwXXPk0POP8dWy5Xq7cKm3HqPkpx3iOKU9NozZkuQXxsRXhRdoyhfCFGdvF4iXTT2wA==}
+  sv@1.10.0:
+    resolution: {integrity: sha512-P7jRGdeb91ZOTVpsnlFPFYRCyErS7vhxH1dADlCNC/mcaNbFQPlIn4IGhIbB5LAfSB9bshGLpFSDPqlDHXcJMQ==}
     hasBin: true
 
   svelte-check@4.7.8:
@@ -2632,7 +2632,7 @@ snapshots:
 
   '@sveltejs/load-config@0.2.3': {}
 
-  '@sveltejs/sv-utils@1.2.0': {}
+  '@sveltejs/sv-utils@1.2.1': {}
 
   '@sveltejs/vite-plugin-svelte@7.3.1(svelte@5.57.3(@typescript-eslint/types@8.72.2))(vite@8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(tsx@4.23.15))':
     dependencies:
@@ -3393,9 +3393,9 @@ snapshots:
 
   source-map@0.6.1: {}
 
-  sv@1.9.0:
+  sv@1.10.0:
     dependencies:
-      '@sveltejs/sv-utils': 1.2.0
+      '@sveltejs/sv-utils': 1.2.1
 
   svelte-check@4.7.8(picomatch@4.0.7)(svelte@5.57.3(@typescript-eslint/types@8.72.2))(typescript@6.0.3):
     dependencies:
